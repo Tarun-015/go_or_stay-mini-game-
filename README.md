@@ -1,10 +1,8 @@
-# analysis_with_python
-
 # Quantified Dilemma Simulator
 
 This project simulates the "Quantified Dilemma" game where multiple strategies (players) decide whether to **GO** or **STAY** in each round. Rewards are assigned based on attendance relative to capacity.
 
-## Project Structure
+ Project Structure
 
 - `attendance_sim.py` : Main simulation engine
 - `strategies/` : Folder containing different strategy implementations
